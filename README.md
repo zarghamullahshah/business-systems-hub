@@ -10,6 +10,7 @@ running on GitHub Pages.
 | --- | --- | --- |
 | [The Copper Kitchen](https://zarghamullahshah.github.io/restaurant-management-system/) | Restaurant | [Demo](https://zarghamullahshah.github.io/restaurant-management-system/) · [Code](https://github.com/zarghamullahshah/restaurant-management-system) |
 | [Sharp Cut Barber Studio](https://zarghamullahshah.github.io/barber-booking-system/) | Barber | [Demo](https://zarghamullahshah.github.io/barber-booking-system/) · [Code](https://github.com/zarghamullahshah/barber-booking-system) |
+| [The Daily Grind Café](https://zarghamullahshah.github.io/cafe-management-system/) | Café | [Demo](https://zarghamullahshah.github.io/cafe-management-system/) · [Code](https://github.com/zarghamullahshah/cafe-management-system) |
 
 ## How they're built
 
@@ -22,4 +23,4 @@ running on GitHub Pages.
 
 Open `index.html` in a browser, or serve the folder with any static server.
 
-Photo: Unsplash (restaurant interior).
+Photos: Unsplash (restaurant interior, barber chairs) and Pexels (café interior).
