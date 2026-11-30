@@ -11,6 +11,7 @@ running on GitHub Pages.
 | [The Copper Kitchen](https://zarghamullahshah.github.io/restaurant-management-system/) | Restaurant | [Demo](https://zarghamullahshah.github.io/restaurant-management-system/) · [Code](https://github.com/zarghamullahshah/restaurant-management-system) |
 | [Sharp Cut Barber Studio](https://zarghamullahshah.github.io/barber-booking-system/) | Barber | [Demo](https://zarghamullahshah.github.io/barber-booking-system/) · [Code](https://github.com/zarghamullahshah/barber-booking-system) |
 | [The Daily Grind Café](https://zarghamullahshah.github.io/cafe-management-system/) | Café | [Demo](https://zarghamullahshah.github.io/cafe-management-system/) · [Code](https://github.com/zarghamullahshah/cafe-management-system) |
+| [IronWorks Fitness Club](https://zarghamullahshah.github.io/gym-management-system/) | Gym | [Demo](https://zarghamullahshah.github.io/gym-management-system/) · [Code](https://github.com/zarghamullahshah/gym-management-system) |
 
 ## How they're built
 
