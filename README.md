@@ -13,6 +13,7 @@ running on GitHub Pages.
 | [The Daily Grind Café](https://zarghamullahshah.github.io/cafe-management-system/) | Café | [Demo](https://zarghamullahshah.github.io/cafe-management-system/) · [Code](https://github.com/zarghamullahshah/cafe-management-system) |
 | [IronWorks Fitness Club](https://zarghamullahshah.github.io/gym-management-system/) | Gym | [Demo](https://zarghamullahshah.github.io/gym-management-system/) · [Code](https://github.com/zarghamullahshah/gym-management-system) |
 | [The Scholars School](https://zarghamullahshah.github.io/school-management-system/) | School | [Demo](https://zarghamullahshah.github.io/school-management-system/) · [Code](https://github.com/zarghamullahshah/school-management-system) |
+| [Sahiwal Public Library](https://zarghamullahshah.github.io/library-management-system/) | Library | [Demo](https://zarghamullahshah.github.io/library-management-system/) · [Code](https://github.com/zarghamullahshah/library-management-system) |
 
 ## How they're built
 
