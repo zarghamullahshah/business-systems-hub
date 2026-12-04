@@ -26,4 +26,6 @@ running on GitHub Pages.
 
 Open `index.html` in a browser, or serve the folder with any static server.
 
-Photos: Unsplash (restaurant interior, barber chairs) and Pexels (café interior).
+Photos: all local, in `assets/`. Restaurant interior and barber chairs via
+Unsplash; café, gym, school and library photos via Pexels. See
+`assets/CREDITS.md`.

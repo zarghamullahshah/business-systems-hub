@@ -11,11 +11,11 @@
 <div class="scroll-progress" id="scroll-progress"></div>
 
 <header class="top" id="top">
-  <a class="brand" href="./">Zargham Ullah Shah <span>Business Systems</span></a>
+  <a class="brand" href="./"><img class="brand-logo" src="assets/logo.svg" alt="" width="36" height="36">Zargham Ullah Shah <span>Business Systems</span></a>
   <nav>
-    <a href="#systems">Systems</a>
-    <a href="#how">How they're built</a>
-    <a href="https://github.com/zarghamullahshah" target="_blank" rel="noopener">GitHub</a>
+    <a href="#systems"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Systems</a>
+    <a href="#how"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>How they're built</a>
+    <a href="https://github.com/zarghamullahshah" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>GitHub</a>
   </nav>
 </header>
 
@@ -34,10 +34,12 @@
       <a class="btn ghost" href="https://zarghamullahshah.github.io/Portfolio/" target="_blank" rel="noopener">Portfolio</a>
     </p>
     <div class="hero-stats reveal">
-      <div class="stat"><strong><span class="count" data-count="5">0</span></strong><span>systems live</span></div>
-      <div class="stat"><strong><span class="count" data-count="47">0</span></strong><span>dishes &amp; services priced in Rs</span></div>
-      <div class="stat"><strong><span class="count" data-count="8">0</span></strong><span>staff workspaces</span></div>
-      <div class="stat"><strong><span class="count" data-count="0">0</span></strong><span>sign-ups to try one</span></div>
+      <div class="stat"><strong><span class="count" id="count-systems" data-count="6">0</span></strong><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>systems live</span></div>
+      <!-- 47 = 19 restaurant dishes + 8 barber services + 17 café items + 3 gym plans -->
+      <div class="stat"><strong><span class="count" data-count="47">0</span></strong><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><path d="M6 1v3"/><path d="M10 1v3"/><path d="M14 1v3"/></svg>dishes &amp; services priced in Rs</span></div>
+      <!-- 8 = 3 restaurant workspaces (manager, chef, waiter) + 2 barber (manager, barber) + 3 café (manager, barista, cashier) -->
+      <div class="stat"><strong><span class="count" data-count="8">0</span></strong><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>staff workspaces</span></div>
+      <div class="stat"><strong><span class="count" data-count="0">0</span></strong><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M17 11l2 2 4-4"/></svg>sign-ups to try one</span></div>
     </div>
   </div>
   <a class="scroll-cue" href="#systems" aria-label="Scroll to the systems"><span></span></a>
@@ -45,8 +47,8 @@
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>The Copper Kitchen — Restaurant</span><i>·</i><span>Sharp Cut — Barber Studio</span><i>·</i><span>The Daily Grind — Café</span><i>·</i><span>IronWorks — Gym</span><i>·</i><span>The Scholars School — School</span><i>·</i>
-    <span>The Copper Kitchen — Restaurant</span><i>·</i><span>Sharp Cut — Barber Studio</span><i>·</i><span>The Daily Grind — Café</span><i>·</i><span>IronWorks — Gym</span><i>·</i><span>The Scholars School — School</span><i>·</i>
+    <span>The Copper Kitchen — Restaurant</span><i>·</i><span>Sharp Cut — Barber Studio</span><i>·</i><span>The Daily Grind — Café</span><i>·</i><span>IronWorks — Gym</span><i>·</i><span>The Scholars School — School</span><i>·</i><span>Sahiwal Public Library — Library</span><i>·</i>
+    <span>The Copper Kitchen — Restaurant</span><i>·</i><span>Sharp Cut — Barber Studio</span><i>·</i><span>The Daily Grind — Café</span><i>·</i><span>IronWorks — Gym</span><i>·</i><span>The Scholars School — School</span><i>·</i><span>Sahiwal Public Library — Library</span><i>·</i>
   </div>
 </div>
 
@@ -58,8 +60,8 @@
 
   <article class="card reveal" data-reveal="left">
     <figure class="card-photo">
-      <img src="assets/interior.jpg" alt="The Copper Kitchen dining room" loading="lazy">
-      <span class="status">Live</span>
+      <img src="assets/restaurant-hero.jpg" alt="The Copper Kitchen dining room" loading="lazy">
+      <span class="status"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Live</span>
     </figure>
     <div class="card-body">
       <p class="card-no">01 — Restaurant</p>
@@ -75,16 +77,16 @@
       </ul>
       <p class="stack">HTML · CSS · JavaScript · localStorage · Neon Postgres · Cloudflare Workers</p>
       <p class="card-links">
-        <a class="btn small" href="https://zarghamullahshah.github.io/restaurant-management-system/" target="_blank" rel="noopener">Live demo</a>
-        <a class="btn small ghost" href="https://github.com/zarghamullahshah/restaurant-management-system" target="_blank" rel="noopener">Source code</a>
+        <a class="btn small" href="https://zarghamullahshah.github.io/restaurant-management-system/" target="_blank" rel="noopener">Live demo <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+        <a class="btn small ghost" href="https://github.com/zarghamullahshah/restaurant-management-system" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>Source code</a>
       </p>
     </div>
   </article>
 
   <article class="card reveal" data-reveal="right">
     <figure class="card-photo">
-      <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1200&amp;q=80&amp;auto=format&amp;fit=crop" alt="Barber chairs and mirrors inside a barbershop" loading="lazy">
-      <span class="status">Live</span>
+      <img src="assets/barber-hero.jpg" alt="Barber chairs and mirrors inside a barbershop" loading="lazy">
+      <span class="status"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Live</span>
     </figure>
     <div class="card-body">
       <p class="card-no">02 — Barber</p>
@@ -100,8 +102,8 @@
       </ul>
       <p class="stack">HTML · CSS · JavaScript · localStorage</p>
       <p class="card-links">
-        <a class="btn small" href="https://zarghamullahshah.github.io/barber-booking-system/" target="_blank" rel="noopener">Live demo</a>
-        <a class="btn small ghost" href="https://github.com/zarghamullahshah/barber-booking-system" target="_blank" rel="noopener">Source code</a>
+        <a class="btn small" href="https://zarghamullahshah.github.io/barber-booking-system/" target="_blank" rel="noopener">Live demo <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+        <a class="btn small ghost" href="https://github.com/zarghamullahshah/barber-booking-system" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>Source code</a>
       </p>
     </div>
   </article>
@@ -109,7 +111,7 @@
   <article class="card reveal" data-reveal="left">
     <figure class="card-photo">
       <img src="assets/cafe-hero.jpg" alt="Inside The Daily Grind Café — espresso machine and pastry case" loading="lazy">
-      <span class="status">Live</span>
+      <span class="status"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Live</span>
     </figure>
     <div class="card-body">
       <p class="card-no">03 — Café</p>
@@ -125,8 +127,8 @@
       </ul>
       <p class="stack">HTML · CSS · JavaScript · localStorage</p>
       <p class="card-links">
-        <a class="btn small" href="https://zarghamullahshah.github.io/cafe-management-system/" target="_blank" rel="noopener">Live demo</a>
-        <a class="btn small ghost" href="https://github.com/zarghamullahshah/cafe-management-system" target="_blank" rel="noopener">Source code</a>
+        <a class="btn small" href="https://zarghamullahshah.github.io/cafe-management-system/" target="_blank" rel="noopener">Live demo <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+        <a class="btn small ghost" href="https://github.com/zarghamullahshah/cafe-management-system" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>Source code</a>
       </p>
     </div>
   </article>
@@ -135,7 +137,7 @@
   <article class="card reveal" data-reveal="right">
     <figure class="card-photo">
       <img src="assets/gym-hero.jpg" alt="Inside IronWorks Fitness Club — the strength floor" loading="lazy">
-      <span class="status">Live</span>
+      <span class="status"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Live</span>
     </figure>
     <div class="card-body">
       <p class="card-no">04 — Gym</p>
@@ -151,8 +153,8 @@
       </ul>
       <p class="stack">HTML · CSS · JavaScript · localStorage</p>
       <p class="card-links">
-        <a class="btn small" href="https://zarghamullahshah.github.io/gym-management-system/" target="_blank" rel="noopener">Live demo</a>
-        <a class="btn small ghost" href="https://github.com/zarghamullahshah/gym-management-system" target="_blank" rel="noopener">Source code</a>
+        <a class="btn small" href="https://zarghamullahshah.github.io/gym-management-system/" target="_blank" rel="noopener">Live demo <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+        <a class="btn small ghost" href="https://github.com/zarghamullahshah/gym-management-system" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>Source code</a>
       </p>
     </div>
   </article>
@@ -161,7 +163,7 @@
   <article class="card reveal" data-reveal="left">
     <figure class="card-photo">
       <img src="assets/school-hero.jpg" alt="Pupils learning in a classroom at The Scholars School" loading="lazy">
-      <span class="status">Live</span>
+      <span class="status"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Live</span>
     </figure>
     <div class="card-body">
       <p class="card-no">05 — School</p>
@@ -177,8 +179,8 @@
       </ul>
       <p class="stack">HTML · CSS · JavaScript · localStorage</p>
       <p class="card-links">
-        <a class="btn small" href="https://zarghamullahshah.github.io/school-management-system/" target="_blank" rel="noopener">Live demo</a>
-        <a class="btn small ghost" href="https://github.com/zarghamullahshah/school-management-system" target="_blank" rel="noopener">Source code</a>
+        <a class="btn small" href="https://zarghamullahshah.github.io/school-management-system/" target="_blank" rel="noopener">Live demo <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+        <a class="btn small ghost" href="https://github.com/zarghamullahshah/school-management-system" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>Source code</a>
       </p>
     </div>
   </article>
@@ -186,7 +188,7 @@
   <article class="card reveal" data-reveal="right">
     <figure class="card-photo">
       <img src="assets/library-hero.jpg" alt="Reading room at Sahiwal Public Library" loading="lazy">
-      <span class="status">Live</span>
+      <span class="status"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Live</span>
     </figure>
     <div class="card-body">
       <p class="card-no">06 — Library</p>
@@ -202,8 +204,8 @@
       </ul>
       <p class="stack">HTML · CSS · JavaScript · localStorage</p>
       <p class="card-links">
-        <a class="btn small" href="https://zarghamullahshah.github.io/library-management-system/" target="_blank" rel="noopener">Live demo</a>
-        <a class="btn small ghost" href="https://github.com/zarghamullahshah/library-management-system" target="_blank" rel="noopener">Source code</a>
+        <a class="btn small" href="https://zarghamullahshah.github.io/library-management-system/" target="_blank" rel="noopener">Live demo <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+        <a class="btn small ghost" href="https://github.com/zarghamullahshah/library-management-system" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>Source code</a>
       </p>
     </div>
   </article>
@@ -217,19 +219,19 @@
   </div>
   <div class="how-grid">
     <div class="reveal">
-      <h3>Real workflows</h3>
+      <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>Real workflows</h3>
       <p>Not screens — the actual job. Orders move from guest to kitchen to bill; bookings get references; sales get recorded.</p>
     </div>
     <div class="reveal" data-reveal="right">
-      <h3>Real data</h3>
+      <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>Real data</h3>
       <p>Every system ships with a believable business inside it: a real menu, real prices, real opening hours. Nothing placeholder.</p>
     </div>
     <div class="reveal">
-      <h3>Live from day one</h3>
+      <h3><svg class="ic" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Live from day one</h3>
       <p>Each system is deployed on GitHub Pages and verified end to end before it is listed here — including on a phone.</p>
     </div>
     <div class="reveal" data-reveal="right">
-      <h3>Cloud database</h3>
+      <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>Cloud database</h3>
       <p>State lives in Neon Postgres behind a Cloudflare Worker, so every device sees the same floor. The Copper Kitchen's cloud sync is being connected now; offline, the system keeps working locally.</p>
     </div>
   </div>
@@ -239,7 +241,7 @@
   <h2>Try one live — no sign-up, no install.</h2>
   <p>Open the restaurant, seat a table, close a bill. Or book a chair in Sahiwal. Or order a coffee in Lahore. Two minutes, and you'll know whether it's real.</p>
   <p class="cta-links">
-    <a class="btn" href="https://zarghamullahshah.github.io/restaurant-management-system/" target="_blank" rel="noopener">Open The Copper Kitchen</a>
+    <a class="btn" href="https://zarghamullahshah.github.io/restaurant-management-system/" target="_blank" rel="noopener">Open The Copper Kitchen <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
     <a class="btn ghost" href="https://zarghamullahshah.github.io/barber-booking-system/" target="_blank" rel="noopener">Book a chair at Sharp Cut</a>
     <a class="btn ghost" href="https://zarghamullahshah.github.io/cafe-management-system/" target="_blank" rel="noopener">Order at The Daily Grind</a>
   </p>

@@ -56,13 +56,32 @@ a { color: var(--copper); }
   text-decoration: none;
   font-size: 19px;
   letter-spacing: .02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
 }
 .brand span {
   color: var(--copper);
   font-size: 14px;
   font-style: italic;
-  margin-left: 8px;
+  margin-left: 0;
 }
+.brand-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  display: block;
+  flex: none;
+}
+
+/* Inline SVG icons — same pattern as the other systems */
+.ic {
+  width: 1.1em;
+  height: 1.1em;
+  vertical-align: -.2em;
+  flex: none;
+}
+.top nav a .ic { margin-right: 5px; }
 .top nav a {
   color: var(--muted);
   text-decoration: none;
@@ -161,6 +180,8 @@ a { color: var(--copper); }
 
 .btn.small { padding: 10px 20px; }
 
+.btn .ic { margin-left: 4px; }
+
 .hero-stats {
   display: flex; gap: 40px; flex-wrap: wrap;
   margin-top: 46px; padding-top: 26px;
@@ -169,6 +190,7 @@ a { color: var(--copper); }
 }
 .stat strong { display: block; font-size: 40px; font-weight: 400; line-height: 1; }
 .stat span { color: var(--muted); font-size: 13.5px; display: block; margin-top: 6px; max-width: 150px; line-height: 1.45; }
+.stat .ic { color: var(--copper); margin-right: 5px; }
 
 .scroll-cue {
   position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); z-index: 4;
@@ -238,6 +260,9 @@ a { color: var(--copper); }
   text-transform: uppercase;
   padding: 5px 12px;
   border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .card-body { padding: 32px 34px; }
@@ -268,9 +293,16 @@ a { color: var(--copper); }
   font-size: 15px;
 }
 
+.features li { position: relative; padding-left: 22px; }
+
 .features li::before {
-  content: "— ";
-  color: var(--copper);
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 14px;
+  height: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c08a4a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5 9.5 18 20 6.5'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .stack {
@@ -300,7 +332,12 @@ a { color: var(--copper); }
   font-size: 21px;
   font-weight: 400;
   margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
+
+.how-grid h3 .ic { color: var(--copper); }
 
 .how-grid p { color: var(--muted); margin: 0; }
 

@@ -48,6 +48,16 @@ var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   items.forEach(function (n) { io.observe(n); });
 })();
 
+/* Hero "systems live" count — always the number of system cards on the
+   page, so the hero can never drift from the list again. The static
+   data-count="6" in the HTML is only the no-JS fallback. */
+(function syncSystemCount() {
+  var el = document.getElementById('count-systems');
+  if (!el) return;
+  var n = document.querySelectorAll('.card').length;
+  if (n > 0) el.setAttribute('data-count', String(n));
+})();
+
 /* Animated counters */
 (function counters() {
   var nums = document.querySelectorAll('.count');
